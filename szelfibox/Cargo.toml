@@ -1,0 +1,22 @@
+[package]
+name = "szelfibox"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+thiserror = "2"
+bytes = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "process", "time", "sync", "signal", "fs", "io-util"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+futures-util = { version = "0.3", features = ["sink"] }
+log = "0.4.35"
+simple_logger = "5.2.0"
+eframe = "0.37.0"
+image = { version = "0.25.10", default-features = false, features = ["jpeg"] }
+axum = "0.6"
+
+[profile.dev.package."*"]
+opt-level = 3

@@ -1,21 +1,10 @@
-straight up "selfing it". and by "it", haha, well. let's justr say. My box
+# Szelfibox
 
-# Straight up running it
+## Running it
+- install and run the Android APK from Releases
+- connect the PC and phone with an USB cable
+- see [szelfibox/README.md](./szelfibox/README.md)
 
-## Dependencies
-- [scrcpy](https://scrcpy.dev/)
-- [v4l2loopback](https://github.com/v4l2loopback/v4l2loopback)
-
-## First build
-### `.env` config
-- Create a config file in `src-tauri/`, example:
-```
-VIDEO_DEVICE=/dev/video0
-FPS=24
-```
-### Installing npm dependencies
-- `cd src/ ; npm i`
-
-## Regular build
-- Use `./build.sh rebuild` for a release build, or `./build.sh` for just running it (you need to rebuild after changing `.env`)
-- Use `cd src/ ; npm run tauri dev` for a dev build
+## Other info
+- The Cloudflare tunnel runs in a Docker container, but the main program doesn't, this is for simplicity and faster build times
+- Configure everything in `./szelfibox/.env` by copying [.env.example](./szelfibox/.env.example)
