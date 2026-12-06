@@ -1,10 +1,7 @@
-# Szelfibox
+# Tauri + SvelteKit + TypeScript
 
-## Dependencies
-- Rust toolchain: `cargo` and `rustc`
-- Docker Engine: `docker`
+This template should help get you started developing with Tauri, SvelteKit and TypeScript in Vite.
 
-## Run
-- copy `.env.example` to `.env`
-- set `CLOUDFLARE_TUNNEL_TOKEN` in `.env`
-- run `./run.sh` 
+## Recommended IDE Setup
+
+[VS Code](https://code.visualstudio.com/) + [Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer).

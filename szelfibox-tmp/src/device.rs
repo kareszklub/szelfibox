@@ -150,7 +150,7 @@ pub async fn run_forever(adb: adb::Adb, port: u16, mut io: Io) {
 async fn handshake(conn: &mut Conn) -> anyhow::Result<proto::Hello> {
     let frame = timeout(Duration::from_secs(1), conn.next())
         .await
-        .context("no HELLO within 2 s (is the app running?)")?
+        .context("no HELLO within 1 second (is the app running?)")?
         .ok_or_else(|| anyhow!("connection closed before HELLO"))?
         .context("read error before HELLO")?;
 
